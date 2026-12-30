@@ -2,24 +2,60 @@
 <testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-23T06:57:35 IST" name="Default suite" finished-at="2026-12-23T06:57:35 IST" duration-ms="197">
+  <suite started-at="2026-12-30T07:10:04 IST" name="Default suite" finished-at="2026-12-30T07:10:04 IST" duration-ms="71">
     <groups>
     </groups>
-    <test started-at="2026-12-23T06:57:35 IST" name="Default test" finished-at="2026-12-23T06:57:35 IST" duration-ms="197">
-      <class name="day12_TestNG.Ex042_Priority">
-        <test-method signature="addToCart()[pri:-7, instance:day12_TestNG.Ex042_Priority@34a3d150]" started-at="2026-12-23T06:57:35 IST" name="addToCart" finished-at="2026-12-23T06:57:35 IST" duration-ms="33" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- addToCart -->
-        <test-method signature="doLogin()[pri:0, instance:day12_TestNG.Ex042_Priority@34a3d150]" started-at="2026-12-23T06:57:35 IST" name="doLogin" finished-at="2026-12-23T06:57:35 IST" duration-ms="5" status="PASS">
+    <test started-at="2026-12-30T07:10:04 IST" name="Default test" finished-at="2026-12-30T07:10:04 IST" duration-ms="71">
+      <class name="day14_TestNG.Ex049_Parameteriztion_DataProvider">
+        <test-method signature="doLogin(java.lang.String,java.lang.String)[pri:0, instance:day14_TestNG.Ex049_Parameteriztion_DataProvider@397fbdb]" started-at="2026-12-30T07:10:04 IST" name="doLogin" data-provider="dp" finished-at="2026-12-30T07:10:04 IST" duration-ms="11" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[tester1@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[password1]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- doLogin -->
-        <test-method signature="doUserReg()[pri:0, instance:day12_TestNG.Ex042_Priority@34a3d150]" started-at="2026-12-23T06:57:35 IST" name="doUserReg" finished-at="2026-12-23T06:57:35 IST" duration-ms="2" status="PASS">
+        <test-method signature="doLogin(java.lang.String,java.lang.String)[pri:0, instance:day14_TestNG.Ex049_Parameteriztion_DataProvider@397fbdb]" started-at="2026-12-30T07:10:04 IST" name="doLogin" data-provider="dp" finished-at="2026-12-30T07:10:04 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[tester2@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[password2]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- doUserReg -->
-      </class> <!-- day12_TestNG.Ex042_Priority -->
+        </test-method> <!-- doLogin -->
+        <test-method signature="doLogin(java.lang.String,java.lang.String)[pri:0, instance:day14_TestNG.Ex049_Parameteriztion_DataProvider@397fbdb]" started-at="2026-12-30T07:10:04 IST" name="doLogin" data-provider="dp" finished-at="2026-12-30T07:10:04 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[tester3@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[password3]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doLogin -->
+      </class> <!-- day14_TestNG.Ex049_Parameteriztion_DataProvider -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

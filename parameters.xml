@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite xmlns:xsi="https://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="https://testng.org/testng-1.1.xsd"
+	name="DemoSuite">
+	<test thread-count="5" name="ChromeTest">
+		<parameter name="browserName" value="chrome"></parameter>
+		<parameter name="siteUrl" value="https://google.com"></parameter>
+		<classes>
+			<class name="day14_TestNG.Ex047_Parameterization" />
+		</classes>
+	</test> <!-- DemoTest -->
+	
+	<test thread-count="5" name="Firefox">
+		<parameter name="browserName" value="firefox"></parameter>
+		<parameter name="siteUrl" value="https://redbus.com"></parameter>
+		<classes>
+			<class name="day14_TestNG.Ex047_Parameterization" />
+		</classes>
+	</test>
+
+</suite> <!-- DemoSuite -->

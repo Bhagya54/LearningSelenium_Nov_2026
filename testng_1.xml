@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite xmlns:xsi="https://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://testng.org/testng-1.1.xsd" name="DemoSuite">
+  <test thread-count="5" name="DemoTest1">
+    <classes>
+      <class name="day13_TestNG.Ex043_TestNGAssertions"/>
+      <class name="day12_TestNG.Ex042_Priority"/>
+    </classes>
+  </test> <!-- DemoTest -->
+  
+  <test thread-count="5" name="DemoTest2">
+    <classes>
+      <class name="day13_TestNG.Ex044_TypesOfAssertions"/>
+      <class name="day12_TestNG.Ex040_Priority"/>
+    </classes>
+  </test>
+</suite> <!-- DemoSuite -->
